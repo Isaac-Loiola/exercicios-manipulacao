@@ -24,16 +24,14 @@
             </div>
         <button type="submit" class="btn btn-primary">Cadastrar</button>
         </form>
-        <h2>Serviços</h2>
+        <h2>Serviço</h2>
             
 </body>
 </html>
 
 <?php 
-    if($_POST['nome']){
-        echo ucwords(trim($_POST['nome'])). "<br>";
-    }
-    if($_POST['descricao']){
-        echo strtolower(str_replace(" ", "-", trim($_POST['descricao']))). "<br> <br>";
+    if($_POST){
+        echo "<p>".ucwords(trim($_POST['nome']))."</p>";
+        echo "<p>".strtolower(str_replace(" ", "-", trim($_POST['descricao']))). "</p>";
     }
 ?>
