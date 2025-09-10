@@ -1,5 +1,5 @@
 <?php 
     $frase = "Câmera Fotografica Profissional X-T100!";
 
-    echo strtolower(trim($frase));
+    echo str_replace(" ", "-", strtolower(trim($frase)));
 ?>
